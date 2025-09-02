@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <h1>Student Digital portalfolio </h1>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I. Hemalatha | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: blue;
+      color: #000;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background: #000;
+      color: #fff;
+      padding: 30px 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 1.2em;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    h2 {
+      border-bottom: 2px solid #000;
+      display: inline-block;
+      padding-bottom: 5px;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: 2px solid #000;
+      background: transparent;
+      color: #000;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #000;
+      color: #fff;
+    }
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #000;
+      border-radius: 5px;
+    }
+    footer {
+      background: #000;
+      color: #fff;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>I. Hemalatha</h1>
+    <p>B.Sc. Computer Science</p>
+    <p>C. Kandaswami Naidu College for Women</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Hello! I am I. Hemalatha, a Computer Science student passionate about technology and learning new skills.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <p>- Programming Basics</p>
+    <p>- Web Development</p>
+    <p>- Problem Solving</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email: hemalatha@example.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <button class="btn" onclick="sayHello()">Say Hello</button>
+  </section>
+
+  <section>
+    <h2>Contact Form</h2>
+    <form id="contactForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="gender">Gender:</label>
+      <select id="gender" required>
+        <option value="">Select</option>
+        <option value="Female">Female</option>
+        <option value="Male">Male</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="contact">Contact No:</label>
+      <input type="tel" id="contact" pattern="[0-9]{10}" placeholder="Enter 10-digit number" required>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 | I. Hemalatha</p>
+  </footer>
+
+  <script>
+    function sayHello() {
+      alert("Hello! Thanks for visiting my portfolio.");
+    }
+
+    // Handle form submission
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault(); // stop page refresh
+
+      let name = document.getElementById("name").value;
+      let gender = document.getElementById("gender").value;
+      let contact = document.getElementById("contact").value;
+
+      alert("Form Submitted!\nName: " + name + "\nGender: " + gender + "\nContact: " + contact);
+      
+      this.reset(); // clear form after submission
+    });
+  </script>
+
+</body>
+</html>
